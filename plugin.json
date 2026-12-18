@@ -1,0 +1,13 @@
+{
+  "name": "design-engineering",
+  "displayName": "设计工程与高级 UI/PPT 视觉规范",
+  "version": "1.1.0",
+  "description": "提炼 Google (Material 3 Expressive)、Apple (HIG / Liquid Glass)、Linear / Vercel / Stripe 及瑞士海报与摄影光影艺术指导范式，为 Web 前端开发、界面重构、设计系统搭建与 PPT 演示文稿制作提供可落地的色彩、排版、光学对齐、物理动效与视觉自检规范。",
+  "author": "mageperline",
+  "repository": "https://github.com/mageperline/design-engineering-skill",
+  "suggestedPrompts": [
+    "按 Google + Apple + Linear 设计工程规范优化这个 Web 页面的色彩、排版与交互细节",
+    "用设计工程规范为这套技术/产品汇报 PPT 设计色阶系统、Bento 母版与视觉节奏",
+    "对当前界面或 PPT 做一次设计工程审计，找出光学对齐、对比度、动效与信息密度的扣分项"
+  ]
+}
