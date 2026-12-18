@@ -62,3 +62,12 @@ description: >-
 2. **阶段 2 — 骨架与信噪比控制**：建立明确的 Z 轴表面层级，确保标题、核心视觉锚点、辅助文本在 3 秒内可分辨主次。
 3. **阶段 3 — 光学与物理打磨**：检查同心圆角、图标光学边距、数字等宽、暗黑抗光晕，以及弹簧可打断性与合成层动画性能。
 4. **阶段 4 — 强制门禁验收**：对照 [references/audit-checklist.md](./references/audit-checklist.md) 逐项核查（PPT 须导出渲染图抽检排版与文字截断，Web 须核验浅/深模式、缩放与交互响应），修复全部高危项后再交付。
+
+---
+
+## 视觉标杆示例（Visual Benchmarks）
+
+开启高水准 Web、海报或 PPT 视觉任务前，可直接用 `read_file` 查看内置的两张双主题 Bento 标杆图，作为视觉密度、对比度与版式节奏的锚点：
+
+- [assets/showcase-gallery-dark.jpg](./assets/showcase-gallery-dark.jpg) — 深色画廊艺术指导 Bento 标杆（不对称 Hero、CNC 倒角高光、Liquid Glass 折射、瑞士朱红尺度对比、16:9 象牙白 Keynote 灯箱）
+- [assets/showcase-spec-light.png](./assets/showcase-spec-light.png) — 浅色设计工程规范速览标杆（M3 五级色阶、同心圆角、非对称按钮内边距、48dp 热区、双轨弹簧与 Web/PPT 样板）

@@ -4,7 +4,15 @@
 
 把 **Google (Material 3 Expressive)**、**Apple (HIG / Keynote / Liquid Glass)**、**Linear / Vercel / Stripe** 以及**瑞士国际主义海报与摄影光影语言**沉淀为可执行的跨 Agent 工程规范（支持 Antigravity、Claude Code、Cursor、Codex）。
 
-![Design Engineering Bento Showcase](./assets/showcase-bento-v2.png)
+## 视觉标杆示例（Visual Showcases）
+
+### 1. 深色画廊艺术指导版（不对称 Hero × 瑞士海报尺度 × 摄影明暗构图）
+
+![Design Engineering Dark Gallery Bento](./assets/showcase-gallery-dark.jpg)
+
+### 2. 浅色设计工程规范速览（M3 色阶 × 同心圆角 × 非对称热区 × Web/PPT 样板）
+
+![Design Engineering Light Spec Sheet](./assets/showcase-spec-light.png)
 
 ## 解决什么问题
 

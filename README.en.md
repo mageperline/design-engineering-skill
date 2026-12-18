@@ -4,7 +4,15 @@
 
 A cross-agent Design Engineering skill (for **Antigravity, Claude Code, Cursor, and Codex**) distilling production practices from **Google (Material 3 Expressive)**, **Apple (HIG / Keynote / Liquid Glass)**, **Linear / Vercel / Stripe**, **Swiss International Typographic Style**, and **editorial studio photography** into executable rules for Web UI and 16:9 presentations.
 
-![Design Engineering Bento Showcase](./assets/showcase-bento-v2.png)
+## Visual Showcases
+
+### 1. Dark Gallery Art Direction (Asymmetric Hero × Swiss Scale × Editorial Lighting)
+
+![Design Engineering Dark Gallery Bento](./assets/showcase-gallery-dark.jpg)
+
+### 2. Light Engineering Spec Sheet (M3 Surface Ramp × Concentric Radii × 48dp Hit Targets × Web/PPT)
+
+![Design Engineering Light Spec Sheet](./assets/showcase-spec-light.png)
 
 ## Why This Skill
 
