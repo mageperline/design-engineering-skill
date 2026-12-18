@@ -1,8 +1,8 @@
 {
   "name": "design-engineering",
   "displayName": "设计工程与高级 UI/PPT 视觉规范",
-  "version": "1.1.0",
-  "description": "提炼 Google (Material 3 Expressive)、Apple (HIG / Liquid Glass)、Linear / Vercel / Stripe 及瑞士海报与摄影光影艺术指导范式，为 Web 前端开发、界面重构、设计系统搭建与 PPT 演示文稿制作提供可落地的色彩、排版、光学对齐、物理动效与视觉自检规范。",
+  "version": "1.2.0",
+  "description": "提炼 Google (Material 3 Expressive)、Apple (HIG / Liquid Glass 暗色液态玻璃配方)、Linear / Vercel / Stripe 及瑞士海报与摄影光影艺术指导范式，内置存量页面改版拆骨协议与移动端仪表盘门禁，为 Web 前端、界面重构与 PPT 制作提供可落地的工程规范。",
   "author": "mageperline",
   "repository": "https://github.com/mageperline/design-engineering-skill",
   "suggestedPrompts": [

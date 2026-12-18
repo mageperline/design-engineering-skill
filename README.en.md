@@ -18,11 +18,11 @@ A cross-agent Design Engineering skill (for **Antigravity, Claude Code, Cursor, 
 
 Unconstrained LLM outputs often converge on generic templates—garish blue-purple gradients, uniform card grids, heavy black shadows, and layout-shifting typography. This skill replaces vague aesthetic adjectives with measurable engineering tolerances, copy-ready CSS/token templates, 16:9 slide budgets, and deterministic audit gates:
 
-- **Perceptual Color & Surface Elevation**: HCT / `oklch` contrast math (`ΔTone ≥ 40` for `3:1`, `≥ 50` for `4.5:1`), 5-tier Material 3 `Surface Container` ramps replacing heavy drop shadows, tokenized State Layers (`8% / 10% / 16%`), and Liquid Glass contrast guardrails.
+- **Perceptual Color & Surface Elevation**: HCT / `oklch` contrast math (`ΔTone ≥ 40` for `3:1`, `≥ 50` for `4.5:1`), 5-tier Material 3 `Surface Container` ramps replacing heavy drop shadows, tokenized State Layers (`8% / 10% / 16%`), and a complete **Dark Liquid Glass physical recipe** (fixed ambient light field + `blur(24–26px) saturate(175–190%)` + specular top highlights + 3-tier hierarchy).
 - **Typography & Optical Compensation**: Zero-reflow `GRAD` hover shifts, dark-mode halation compensation, `tabular-nums`, Apple concentric radii (`R_outer = R_inner + padding`), asymmetric leading-icon button padding, and `≥ 48dp / 44px` hit-target decoupling.
 - **Dual-Track Spring Physics & Modern Web**: Spatial (interruptible overshoot) vs. Effects (critically damped `1.0` zero-flicker) springs, CSS `linear()`, native View Transitions / Anchor Positioning, and Core Web Vitals (`INP < 200ms`) architecture.
 - **16:9 Slides & Bento Systems**: Action Titles, safe margins, minimum type scales (`≥ 14–16pt` body), projector contrast hardening, and implementation specs for both `python-pptx` and HTML Slides (Slidev / Reveal.js).
-- **Editorial Art Direction & Anti-Slop Audits**: Asymmetric Hero Bento hierarchy, Swiss typographic scale contrast, CNC specular rim borders, analog film grain, and 10-point Web / PPT pre-delivery checklists.
+- **Redesign Protocol, Mobile Dashboard Gates & Art Direction**: Forced structural subtraction for existing UI redesigns, 6 narrow-screen (`375–430px`) data-dashboard gates, asymmetric Hero Bento, CNC specular rim borders, and 10-point Web / PPT checklists.
 
 ---
 

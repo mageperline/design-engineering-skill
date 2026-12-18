@@ -60,13 +60,77 @@
 
 ---
 
-## 5. Apple Liquid Glass 材质边界与可读性护栏
+## 5. Apple Liquid Glass 物理材质配方与三层分工
 
-半透明折射玻璃在视觉上极富质感，但滥用会直接摧毁可读性。必须遵守三条边界：
+在纯死黑（`#000000`）上直接加 `backdrop-filter: blur()` 只会得到发灰发脏的半透明塑料。真正的苹果液态玻璃质感必须同时具备 **底层环境光场 + 三层玻璃分工 + 镜面倒角高光 + 可读性兜底**：
 
-1. **仅限悬浮工具壳（Chrome）**：只允许用于顶部悬浮导航栏、底部工具胶囊、浮动命令条或上下文工具栏；**严禁**用于长文阅读面板、密集数据表格或主内容卡片。
-2. **三件套缺一不可**：背景模糊 + 饱和度补偿 + 顶部 `1px` 镜面高光内边框（模拟边缘折射）。
-3. **底层对比度兜底（防翻车机制）**：当玻璃下方出现高对比图片、文字或花哨色彩时，必须提高背景遮罩不透明度（浅色 `≥ 0.78`、深色 `≥ 0.72`），或在检测到无 `backdrop-filter` / 高对比偏好（`prefers-contrast: more`）时回退为实色容器。
+### 5.1 底层固定环境光场（让玻璃有光可折射）
+
+没有背景光影，玻璃就无法产生折射层次。全屏应用或暗黑仪表盘底层必须放一层固定柔焦光场：
+
+```css
+.ambient-light-field {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(65% 45% at 18% 12%, rgba(232, 108, 62, 0.16), transparent 65%),
+    radial-gradient(55% 45% at 86% 42%, rgba(72, 149, 239, 0.14), transparent 68%),
+    radial-gradient(60% 45% at 35% 88%, rgba(94, 180, 170, 0.10), transparent 70%),
+    #05070C;
+}
+```
+
+### 5.2 三层玻璃分工（严禁嵌套双层 `backdrop-filter`）
+
+| 玻璃层级 | 适用组件 | 物理参数与视觉护栏 |
+|---|---|---|
+| **Tier 1 · 高透液态玻璃** | 顶部悬浮按钮、浮动导航胶囊、工具条（Chrome） | `background: rgba(255,255,255,0.10)`、`backdrop-filter: blur(24px) saturate(190%)`、顶部强镜面高光 `inset 0 1px 0.5px rgba(255,255,255,0.35)`；圆形按钮视觉尺寸压轻至 `38–40px`（保持 `44px` 隐形热区） |
+| **Tier 2 · 深烟熏磨砂玻璃** | 暗色仪表盘主内容 Bento 卡片（**需配合 5.1 环境光场与高对比亮字**） | `linear-gradient(160deg, rgba(255,255,255,0.085) 0%, rgba(18,22,32,0.58) 100%)`、`backdrop-filter: blur(26px) saturate(175%)` + `1px` 左上亮→右下暗 **Specular 倒角边框** + 顶部高光 `inset 0 1px 0 rgba(255,255,255,0.22)` |
+| **Tier 3 · 轻量内嵌凹槽** | 卡片内 2×2 子格、分段控件、列表内嵌卡 | **禁止再开 `backdrop-filter`**（防手机掉帧与文字发糊），改用 `background: rgba(255,255,255,0.045)` + `inset 0 1px 0 rgba(255,255,255,0.08)`，圆角严格遵守 `R_inner = R_outer - padding` |
+
+### 5.3 可直接复制的暗色液态玻璃 CSS 类
+
+```css
+/* Tier 1: 高透悬浮 Chrome 按钮/胶囊 */
+.glass-chrome {
+  background: rgba(255, 255, 255, 0.10);
+  backdrop-filter: blur(24px) saturate(190%);
+  -webkit-backdrop-filter: blur(24px) saturate(190%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow:
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.35),
+    0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+/* Tier 2: 深烟熏磨砂主卡片 */
+.glass-card-smoked {
+  position: relative;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.085) 0%, rgba(18, 22, 32, 0.58) 100%);
+  backdrop-filter: blur(26px) saturate(175%);
+  -webkit-backdrop-filter: blur(26px) saturate(175%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+/* Tier 3: 卡片内嵌子格（零 blur 开销） */
+.glass-recessed {
+  background: rgba(255, 255, 255, 0.045);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* 可读性护栏：高对比偏好或无透明支持时回退实色 */
+@media (prefers-contrast: more) {
+  .glass-chrome, .glass-card-smoked {
+    backdrop-filter: none;
+    background: #141822;
+    border-color: rgba(255, 255, 255, 0.28);
+  }
+}
+```
+
+> **传统高密度长文/表格护栏**：纯文档阅读页或密集财务表格仍禁止大面积半透明背景，应使用高不透明度（浅色 `≥ 0.78`、深色 `≥ 0.72`）或 Section 2 的实色 `Surface Container`；暗色玻璃上的主字保持 `#F4F6FA`，次级文字不低于 `rgba(235, 240, 248, 0.62)`。
 
 ---
 

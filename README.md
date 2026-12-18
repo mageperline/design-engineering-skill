@@ -18,11 +18,11 @@
 
 AI 写出的前端界面或生成的 PPT 往往陷入“蓝紫渐变 + 三栏均等白卡 + 浓黑投影 + 失控字体”的模板腔。本 Skill 把一线产品团队的隐形设计工程细节拆解成硬数值、CSS/Token 骨架、16:9 幻灯片版式红线与交付前自检门禁：
 
-- **感知色彩与表面层级**：Google HCT / `oklch` 对比度数学保底（`ΔTone ≥ 40/50`）、5 级 `Surface Container` 替代脏阴影、`8%/10%/16%` State Layers、Liquid Glass 悬浮材质护栏。
+- **感知色彩与表面层级**：Google HCT / `oklch` 对比度数学保底（`ΔTone ≥ 40/50`）、5 级 `Surface Container` 替代脏阴影、`8%/10%/16%` State Layers、**Apple 暗色 Liquid Glass 四件套物理配方**（固定环境光场 + `blur(24–26px) saturate(175–190%)` + 镜面高光 + 三层分工）。
 - **字体工程与光学对齐**：`GRAD` 轴悬停防抖、深色模式抗光晕补偿、`tabular-nums`、Apple 同心圆角公式（`R_outer = R_inner + padding`）、非对称图标按钮内边距与 `≥ 48dp / 44px` 隐形热区解耦。
 - **双轨物理动效与现代 Web**：Spatial（可打断回弹）vs Effects（临界阻尼 `1.0` 零闪烁）弹簧体系、CSS `linear()`、View Transitions / Anchor Positioning 原生能力与 Chrome/Canvas 架构准则。
 - **16:9 幻灯片与 Bento 汇报系统**：Action Title 结论句、安全边距、字阶与单页字数预算、投影防吃色保护、`python-pptx` 与 HTML Slides（Slidev/Reveal.js）落地规范。
-- **海报级艺术指导与反 AI 腔门禁**：不对称 Hero Bento、极端尺度对比、CNC 倒角边缘高光（Specular Rim）、微胶片颗粒与交付前 10 项量化自检。
+- **改版拆骨协议、移动端仪表盘门禁与艺术指导**：存量页面强制结构减法、375–430px 窄屏数据仪表盘 6 项专属红线、不对称 Hero Bento、CNC 倒角边缘高光与 10 项量化自检。
 
 ---
 
